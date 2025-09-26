@@ -1,1 +1,1 @@
-console.log("olá, mundog")
+console.log("olá, mundo");
